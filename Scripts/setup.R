@@ -34,7 +34,17 @@ output_folder_Tcell_master <- glue("{onedrivefolder}/data/T cell data")
 # Define the columns that are NOT measurements
 non_measurement_cols <- c("Exp label", "Vaccine", "Sex", "Mouse #", "Exclude (Y/N)")
 
+bcell_folder   <- glue("{onedrivefolder}/Data/B cell data")
 
+file_list_bcell <- list.files(
+  path       = bcell_folder,
+  pattern    = "\\.xlsx?$",
+  full.names = TRUE
+)
+
+non_measurement_cols_bcell <- c(
+  "Exp label", "Vaccine", "Sex", "Mouse #", "Exclude (Y/N)", "Timepoint"
+)
 
 theme_set(theme_bw())
 

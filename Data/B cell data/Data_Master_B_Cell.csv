@@ -1,0 +1,2081 @@
+"Exp_label","Mouse_number","Vaccine","Sex","Day","Exp_Date","Rep_Num","Cell_Type","Unit","Measurement_type","Value"
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","Neut IC50",20
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","ELISA Spike",100519.449576489
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",789586
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",122347
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",911933
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","ASC count ILN",4142
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","ASC count pLN",986
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",5128
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","GC count ILN",31394
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","GC count pLN",6736
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",38130
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",6636
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",1095
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",7731
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",758
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",79
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",837
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",8568
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",37.2
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",48.7
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",57.3
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",44.4
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",5.01
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",2.53
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",2.9
+"D8 TM-01","1","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","Neut IC50",166.9
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","ELISA Spike",105342.473821473
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",410852
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",248308
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",659160
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","ASC count ILN",7298
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","ASC count pLN",3145
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",10443
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","GC count ILN",17576
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","GC count pLN",11427
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",29003
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",2698
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",2349
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",5047
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",500
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",165
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",665
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",5712
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",38.5
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",43.3
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",56.6
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",52.4
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",4
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",6.67
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",6
+"D8 TM-02","2","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",3.03
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","Neut IC50",20
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","ELISA Spike",52363.2477304416
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",514036
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",304980
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",819016
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","ASC count ILN",1178
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","ASC count pLN",6092
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",7270
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","GC count ILN",14326
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","GC count pLN",19968
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",34294
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",3036
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",5726
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",8762
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",278
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",491
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",769
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",9531
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",42.8
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",47.1
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",51.8
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",47.1
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",2.16
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",5.3
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",2.88
+"D8 TM-03","3","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",1.43
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","Neut IC50",100.9
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","ELISA Spike",102754.17589093
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",788106
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",92695
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",880801
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","ASC count ILN",8632
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","ASC count pLN",370
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",9002
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","GC count ILN",37678
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","GC count pLN",4384
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",42062
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",9066
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",971
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",10037
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",852
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",34
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",886
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",10923
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",34.7
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",43.2
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",59.3
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",48.3
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",4.93
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",2.94
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",6.1
+"D8 TM-04","4","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","Neut IC50",54.24
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","ELISA Spike",21931.8232688404
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",484278
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",65094
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",549372
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","ASC count ILN",706
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","ASC count pLN",266
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",972
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","GC count ILN",12168
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","GC count pLN",3246
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",15414
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",2108
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",611
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",2719
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",236
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",53
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",289
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",3008
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",43.4
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",59.2
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",50.7
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",32.6
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",1.69
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",3.77
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",3.39
+"D8 TM-05","5","TM",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","Neut IC50",64.55
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","ELISA Spike",36131.3557951637
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",415072
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",90579
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",505651
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","ASC count ILN",604
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","ASC count pLN",732
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",1336
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","GC count ILN",10454
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","GC count pLN",4742
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",15196
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",2728
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",996
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",3724
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",342
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",105
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",447
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",4171
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",43.8
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",49.6
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",47.7
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",44.9
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",2.92
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",5.71
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",2.92
+"D8 TMd21-01","1","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","Neut IC50",90.4
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","ELISA Spike",80849.720251826
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",337308
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",36003
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",373311
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","ASC count ILN",714
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","ASC count pLN",143
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",857
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","GC count ILN",9310
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","GC count pLN",2131
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",11441
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",1666
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",476
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",2142
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",234
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",39
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",273
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",2415
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",53.4
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",50
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",39.6
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",42.9
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",3.42
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",3.42
+"D8 TMd21-02","2","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","Neut IC50",20
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","ELISA Spike",26226.1019529181
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",394360
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",158232
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",552592
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","ASC count ILN",980
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","ASC count pLN",3498
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",4478
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","GC count ILN",10140
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","GC count pLN",8777
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",18917
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",2068
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",1228
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",3296
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",246
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",101
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",347
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",3643
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",44.7
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",46.2
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",45.9
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",47.3
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",2.44
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",7.92
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D8 TMd21-03","3","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0.99
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","Neut IC50",30.99
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","ELISA Spike",35264.1715141878
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",771106
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",18080
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",789186
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","ASC count ILN",2560
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","ASC count pLN",33
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",2593
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","GC count ILN",15796
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","GC count pLN",1149
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",16945
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",3610
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",383
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",3993
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",434
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",20
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",454
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",4447
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",41.8
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",41.3
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",48.4
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",51.2
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",2.76
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",5.07
+"D8 TMd21-04","4","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","Neut IC50",31.49
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","ELISA Spike",57763.3749999506
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",592394
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",77223
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",669617
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","ASC count ILN",1042
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","ASC count pLN",354
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",1396
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","GC count ILN",17612
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","GC count pLN",3817
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",21429
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",4200
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",667
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",4867
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",820
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",41
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",861
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",5728
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",49.4
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",42.3
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",40.4
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",51.3
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",2.93
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",4.88
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",1.22
+"D8 TMd21-05","5","TMd21",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","Neut IC50",26.19
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","ELISA Spike",3911.56241947927
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",352434
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",37976
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",390410
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","ASC count ILN",102
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","ASC count pLN",83
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",185
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","GC count ILN",9830
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","GC count pLN",2738
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",12568
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",1738
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",301
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",2039
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",100
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",28
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",128
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",2167
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",41.7
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",35.9
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",49.8
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",57.8
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",4
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",2
+"D8 Sol-01","1","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","Neut IC50",49
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","ELISA Spike",5464.26393426804
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",592842
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",53428
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",646270
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","ASC count ILN",1180
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","ASC count pLN",221
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",1401
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","GC count ILN",31204
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","GC count pLN",4073
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",35277
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",5564
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",605
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",6169
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",870
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",58
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",928
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",7097
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",42.8
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",47.8
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",51.3
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",44
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",1.84
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",1.72
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0.23
+"D8 Sol-02","2","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","Neut IC50",22.15
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","ELISA Spike",3676.74590383396
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",626846
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",13976
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",640822
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","ASC count ILN",648
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","ASC count pLN",7
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",655
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","GC count ILN",23256
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","GC count pLN",416
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",23672
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",4388
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",81
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",4469
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",618
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",2
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",620
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",5089
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",49.7
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",45.7
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",43.1
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",45.7
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",1.94
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",1.29
+"D8 Sol-03","3","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","Neut IC50",45.05
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","ELISA Spike",2328.36585069778
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",381978
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",NA
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",381978
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","ASC count ILN",106
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","ASC count pLN",NA
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",106
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","GC count ILN",5446
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","GC count pLN",NA
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",5446
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",1048
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",NA
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",1048
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",88
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",NA
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",88
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",1136
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",61.6
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",NA
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",28.6
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",NA
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",NA
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D8 Sol-04","4","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",NA
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","Neut IC50",20
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","ELISA Spike",4101.19564734056
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",415170
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",119016
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",534186
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","ASC count ILN",542
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","ASC count pLN",117
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",659
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","GC count ILN",13336
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","GC count pLN",5810
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",19146
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",2180
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",1114
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",3294
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",420
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",82
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",502
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",3796
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",48.5
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",46.1
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",42.7
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",44.2
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",3.81
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",1.22
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0.95
+"D8 Sol-05","5","SOL",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","Neut IC50",20
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","ELISA Spike",100
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",205552
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",2370
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",207922
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","ASC count ILN",24
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","ASC count pLN",1
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",25
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","GC count ILN",466
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","GC count pLN",6
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",472
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",5.01
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D8 Int-01","1","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","Neut IC50",20
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","ELISA Spike",100
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",265972
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",3620
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",269592
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","ASC count ILN",48
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","ASC count pLN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",48
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","GC count ILN",144
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","GC count pLN",8
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",152
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",2
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",2
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",2
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",100
+"D8 Int-02","2","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","Neut IC50",20
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","ELISA Spike",100
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",248006
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",528
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",248534
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","ASC count ILN",28
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","ASC count pLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",28
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","GC count ILN",206
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","GC count pLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",206
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",2
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",2
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",2
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D8 Int-03","3","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","Neut IC50",20
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","ELISA Spike",100
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",4850
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",56741
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",61591
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","ASC count ILN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","ASC count pLN",11
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",11
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","GC count ILN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","GC count pLN",89
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",89
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D8 Int-04","4","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","Neut IC50",20
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","ELISA Spike",100
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","Total B Cell ILN",1180
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","Total B Cell pLN",33499
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","Total B cell count (all LN)",34679
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","ASC count ILN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","ASC count pLN",9
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","Total ASC count (all LN)",9
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","GC count ILN",2
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","GC count pLN",22
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","Total GC B cell count (all LN)",24
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","S+ GC count ILN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","S+ GC count pLN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","Total S+ GC count (all LN)",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","S+ Sw count ILN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","S+ Sw count pLN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","Total S+ Sw count (all LN)",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","number","Total S+ count (all LN)",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D8 Int-05","5","IC",NA,8,"2026-04-02",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","Neut IC50",164.1
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","ELISA Spike",138923.333379324
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",298494
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",3615
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",302109
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","ASC count ILN",66
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","ASC count pLN",1
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",67
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","GC count ILN",11050
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","GC count pLN",409
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",11459
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",2614
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",87
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",2701
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",98
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",1
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",99
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",2800
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",56.5
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",73.6
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",39.8
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",23
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",2.04
+"D14 TM-01","1","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","Neut IC50",24.7
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","ELISA Spike",39732.0875601
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",266698
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",2059
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",268757
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","ASC count ILN",26
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","ASC count pLN",0
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",26
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","GC count ILN",2256
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","GC count pLN",41
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",2297
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",542
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",7
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",549
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",28
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",1
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",29
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",578
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",39.5
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",71.4
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",56.5
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 TM-02","2","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","Neut IC50",288.4
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","ELISA Spike",86382.1198509128
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",281170
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",17538
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",298708
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","ASC count ILN",92
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","ASC count pLN",16
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",108
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","GC count ILN",10468
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","GC count pLN",1393
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",11861
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",2940
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",386
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",3326
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",56
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",4
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",60
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",3386
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",54.4
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",52.8
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",41.4
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",39.6
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",7.14
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",3.57
+"D14 TM-03","3","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","Neut IC50",149.9
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","ELISA Spike",369539.933825673
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",424138
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",12557
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",436695
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","ASC count ILN",20
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","ASC count pLN",2
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",22
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","GC count ILN",11288
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","GC count pLN",1261
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",12549
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",2610
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",188
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",2798
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",104
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",104
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",2902
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",58.5
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",80.3
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",32.6
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",12.8
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",5.77
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 TM-04","4","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","Neut IC50",606.3
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","ELISA Spike",136252.195727793
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",148318
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",8766
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",157084
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","ASC count ILN",32
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","ASC count pLN",3
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",35
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","GC count ILN",6426
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","GC count pLN",1069
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",7495
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",1532
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",118
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",1650
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",8
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",1
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",9
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",1659
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",52.3
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",69.5
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",42.4
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",25.4
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 TM-05","5","TM",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","Neut IC50",533.3
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","ELISA Spike",137095.761140164
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",311270
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",1634
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",312904
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","ASC count ILN",114
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","ASC count pLN",0
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",114
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","GC count ILN",7204
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","GC count pLN",175
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",7379
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",2322
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",29
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",2351
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",36
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",36
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",2387
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",46.7
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",51.7
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",47.9
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",31
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",5.56
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",5.56
+"D14 TMd21-01","1","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","Neut IC50",368
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","ELISA Spike",192884.201207033
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",350374
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",3696
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",354070
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","ASC count ILN",118
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","ASC count pLN",1
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",119
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","GC count ILN",4042
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","GC count pLN",275
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",4317
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",932
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",23
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",955
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",24
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",24
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",979
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",48.3
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",69.6
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",45.5
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",30.4
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 TMd21-02","2","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","Neut IC50",153.3
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","ELISA Spike",116142.188070821
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",158326
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",20221
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",178547
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","ASC count ILN",42
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","ASC count pLN",6
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",48
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","GC count ILN",3808
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","GC count pLN",907
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",4715
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",1072
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",273
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",1345
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",22
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",1
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",23
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",1368
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",58.4
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",55.7
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",35.1
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",34.8
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 TMd21-03","3","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","Neut IC50",218.6
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","ELISA Spike",159472.787573719
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",123090
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",1498
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",124588
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","ASC count ILN",58
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","ASC count pLN",0
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",58
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","GC count ILN",3676
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","GC count pLN",91
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",3767
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",826
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",38
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",864
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",26
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",26
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",890
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",61.3
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",73.7
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",32.7
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",23.7
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 TMd21-04","4","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","Neut IC50",90.09
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","ELISA Spike",177182.193353393
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",226628
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",19066
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",245694
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","ASC count ILN",40
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","ASC count pLN",8
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",48
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","GC count ILN",4550
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","GC count pLN",1404
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",5954
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",972
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",339
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",1311
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",24
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",2
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",26
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",1337
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",66.3
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",62.2
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",26.5
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",32.7
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 TMd21-05","5","TMd21",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","Neut IC50",20
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","ELISA Spike",34715.5764668366
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",198110
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",NA
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",198110
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","ASC count ILN",8
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","ASC count pLN",NA
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",8
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","GC count ILN",2490
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","GC count pLN",NA
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",2490
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",342
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",NA
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",342
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",6
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",NA
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",6
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",348
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",62
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",NA
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",32.2
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",NA
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",NA
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 Sol-01","1","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",NA
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","Neut IC50",20
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","ELISA Spike",24815.4032467821
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",279374
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",7502
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",286876
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","ASC count ILN",16
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","ASC count pLN",1
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",17
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","GC count ILN",2640
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","GC count pLN",294
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",2934
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",592
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",19
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",611
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",20
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",20
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",631
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",56.8
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",89.5
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",34.1
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",5.26
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 Sol-02","2","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","Neut IC50",20
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","ELISA Spike",15632.3408271877
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",362218
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",2110
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",364328
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","ASC count ILN",16
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","ASC count pLN",0
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",16
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","GC count ILN",3146
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","GC count pLN",109
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",3255
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",878
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",25
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",903
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",40
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",40
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",943
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",73.8
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",72
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",19.6
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",20
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",10
+"D14 Sol-03","3","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","Neut IC50",20
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","ELISA Spike",88396.4692095249
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",43148
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",3891
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",47039
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","ASC count ILN",18
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","ASC count pLN",3
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",21
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","GC count ILN",1052
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","GC count pLN",377
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",1429
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",118
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",75
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",193
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",2
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",1
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",3
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",196
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",47.5
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",70.7
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",39
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",18.7
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 Sol-04","4","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","Neut IC50",29.19
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","ELISA Spike",24892.002237022
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",234578
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",535
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",235113
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","ASC count ILN",32
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","ASC count pLN",0
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",32
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","GC count ILN",3052
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","GC count pLN",26
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",3078
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",510
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",0
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",510
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",30
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",30
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",540
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",69
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",25.5
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 Sol-05","5","SOL",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","Neut IC50",20
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","ELISA Spike",100
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",154488
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",2196
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",156684
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","ASC count ILN",20
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","ASC count pLN",1
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",21
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","GC count ILN",1004
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","GC count pLN",4
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",1008
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 Int-01","1","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","Neut IC50",20
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","ELISA Spike",100
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",191940
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",4664
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",196604
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","ASC count ILN",20
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","ASC count pLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",20
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","GC count ILN",190
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","GC count pLN",25
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",215
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 Int-02","2","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","Neut IC50",20
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","ELISA Spike",100
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",124236
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",6110
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",130346
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","ASC count ILN",34
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","ASC count pLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",34
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","GC count ILN",140
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","GC count pLN",35
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",175
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 Int-03","3","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","Neut IC50",20
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","ELISA Spike",100
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",474042
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",44349
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",518391
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","ASC count ILN",32
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","ASC count pLN",3
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",35
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","GC count ILN",758
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","GC count pLN",82
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",840
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",2
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",0
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",2
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",2
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",2
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",4
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 Int-04","4","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","Neut IC50",20
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","ELISA Spike",100
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","Total B Cell ILN",75958
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","Total B Cell pLN",1323
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","Total B cell count (all LN)",77281
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","ASC count ILN",12
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","ASC count pLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","Total ASC count (all LN)",12
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","GC count ILN",66
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","GC count pLN",12
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","Total GC B cell count (all LN)",78
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","S+ GC count ILN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","S+ GC count pLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","Total S+ GC count (all LN)",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","S+ Sw count ILN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","S+ Sw count pLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","Total S+ Sw count (all LN)",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","number","Total S+ count (all LN)",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D14 Int-05","5","IC",NA,14,"2026-04-09",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","Neut IC50",177.2
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","ELISA Spike",52737.1483968512
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",507932
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",2462
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",510394
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","ASC count ILN",84
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",84
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","GC count ILN",2164
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","GC count pLN",65
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",2229
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",498
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",8
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",506
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",16
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",16
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",522
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",67.5
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",75
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",26.1
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",12.5
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",25
+"D28 TM-01","1","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","Neut IC50",759
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","ELISA Spike",300355.348332481
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",465726
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",698
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",466424
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","ASC count ILN",60
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",60
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","GC count ILN",6694
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","GC count pLN",5
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",6699
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",1538
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",2
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",1540
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",48
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",48
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",1588
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",57.2
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",50
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",36.4
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",50
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",12.5
+"D28 TM-02","2","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","Neut IC50",281.2
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","ELISA Spike",133826.269873577
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",410112
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",7040
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",417152
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","ASC count ILN",164
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","ASC count pLN",1
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",165
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","GC count ILN",6142
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","GC count pLN",133
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",6275
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",496
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",19
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",515
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",62
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",1
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",63
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",578
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",63.3
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",57.9
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",32.7
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",42.1
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",3.23
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",19.4
+"D28 TM-03","3","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","Neut IC50",518.7
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","ELISA Spike",46090.5214592103
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",136982
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",NA
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",136982
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","ASC count ILN",4
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","ASC count pLN",NA
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",4
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","GC count ILN",1966
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","GC count pLN",NA
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",1966
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",396
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",NA
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",396
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",8
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",NA
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",8
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",404
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",69.2
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",NA
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",20.2
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",NA
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",NA
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D28 TM-04","4","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",NA
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","Neut IC50",114.8
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","ELISA Spike",143839.087183279
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",406126
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",1348
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",407474
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","ASC count ILN",32
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",32
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","GC count ILN",1832
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","GC count pLN",15
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",1847
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",388
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",4
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",392
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",18
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",18
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",410
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",60.8
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",75
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",26.8
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",25
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",33.3
+"D28 TM-05","5","TM",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","Neut IC50",649.2
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","ELISA Spike",132892.364099274
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",228306
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",16235
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",244541
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","ASC count ILN",18
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","ASC count pLN",3
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",21
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","GC count ILN",1530
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","GC count pLN",475
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",2005
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",506
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",59
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",565
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",18
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",18
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",583
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",75.5
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",69.5
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",13.4
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",16.9
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D28 TMd21-01","1","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","Neut IC50",1851
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","ELISA Spike",187304.143677113
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",407274
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",390
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",407664
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","ASC count ILN",24
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",24
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","GC count ILN",3622
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","GC count pLN",1
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",3623
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",674
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",0
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",674
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",18
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",18
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",692
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",58.8
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",25.8
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D28 TMd21-02","2","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","Neut IC50",476.7
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","ELISA Spike",70966.6042335794
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",506070
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",5336
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",511406
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","ASC count ILN",70
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",70
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","GC count ILN",4678
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","GC count pLN",159
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",4837
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",1060
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",13
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",1073
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",18
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",18
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",1091
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",65.7
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",38.5
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",20
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",38.5
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",11.1
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",11.1
+"D28 TMd21-03","3","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","Neut IC50",644.4
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","ELISA Spike",183609.904390818
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",327366
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",25761
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",353127
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","ASC count ILN",28
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",28
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","GC count ILN",4160
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","GC count pLN",429
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",4589
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",1010
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",74
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",1084
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",16
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",16
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",1100
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",68.3
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",81.1
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",20.2
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",10.8
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",12.5
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",12.5
+"D28 TMd21-04","4","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","Neut IC50",255
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","ELISA Spike",112310.866680262
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",261884
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",597
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",262481
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","ASC count ILN",24
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",24
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","GC count ILN",2326
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","GC count pLN",16
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",2342
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",314
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",4
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",318
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",10
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",10
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",328
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",66.9
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",75
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",21
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",25
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",40
+"D28 TMd21-05","5","TMd21",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","Neut IC50",27.76
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","ELISA Spike",15779.1361076867
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",108710
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",856
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",109566
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","ASC count ILN",4
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",4
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","GC count ILN",130
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","GC count pLN",13
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",143
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",22
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",1
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",23
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",2
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",2
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",25
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",81.8
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D28 Sol-01","1","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","Neut IC50",20
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","ELISA Spike",17770.6312100332
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",249294
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",7339
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",256633
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","ASC count ILN",16
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","ASC count pLN",2
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",18
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","GC count ILN",852
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","GC count pLN",16
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",868
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",50
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",1
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",51
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",4
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",4
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",55
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",76
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",12
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",100
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",50
+"D28 Sol-02","2","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","Neut IC50",20
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","ELISA Spike",14233.7743339599
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",429876
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",8203
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",438079
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","ASC count ILN",22
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","ASC count pLN",3
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",25
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","GC count ILN",712
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","GC count pLN",127
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",839
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",48
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",26
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",74
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",4
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",4
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",78
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",66.7
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",57.7
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",16.7
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",26.9
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",50
+"D28 Sol-03","3","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","Neut IC50",27.36
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","ELISA Spike",41026.4612790082
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",455390
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",5459
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",460849
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","ASC count ILN",22
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",22
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","GC count ILN",1822
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","GC count pLN",67
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",1889
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",190
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",10
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",200
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",12
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",1
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",13
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",213
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",66.3
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",80
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",27.4
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",16.7
+"D28 Sol-04","4","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","Neut IC50",64.92
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","ELISA Spike",45308.8132072823
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",147040
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",205
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",147245
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","ASC count ILN",6
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",6
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","GC count ILN",1400
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","GC count pLN",8
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",1408
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",250
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",3
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",253
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",8
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",8
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",261
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",76
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",66.7
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",15.2
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",33.3
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D28 Sol-05","5","SOL",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","Neut IC50",20
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","ELISA Spike",100
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",160790
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",529
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",161319
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","ASC count ILN",10
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","ASC count pLN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",10
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","GC count ILN",252
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","GC count pLN",1
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",253
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",4
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",4
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",4
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",50
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D28 Int-01","1","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","Neut IC50",20
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","ELISA Spike",100
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",159136
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",3880
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",163016
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","ASC count ILN",6
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","ASC count pLN",2
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",8
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","GC count ILN",156
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","GC count pLN",2
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",158
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",2
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",2
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",2
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",100
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D28 Int-02","2","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","Neut IC50",20
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","ELISA Spike",100
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",243356
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",8680
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",252036
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","ASC count ILN",20
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","ASC count pLN",2
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",22
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","GC count ILN",498
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","GC count pLN",1
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",499
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",2
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",2
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",2
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",100
+"D28 Int-03","3","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","Neut IC50",20
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","ELISA Spike",100
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",170676
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",5498
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",176174
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","ASC count ILN",28
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","ASC count pLN",2
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",30
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","GC count ILN",916
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","GC count pLN",24
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",940
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",4
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",0
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",4
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",4
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",4
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",8
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",100
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D28 Int-04","4","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","Neut IC50",20
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","ELISA Spike",122.520818868586
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","Total B Cell ILN",345530
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","Total B Cell pLN",4679
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","Total B cell count (all LN)",350209
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","ASC count ILN",18
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","ASC count pLN",1
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","Total ASC count (all LN)",19
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","GC count ILN",248
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","GC count pLN",8
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","Total GC B cell count (all LN)",256
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","S+ GC count ILN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","S+ GC count pLN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","Total S+ GC count (all LN)",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","S+ Sw count ILN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","S+ Sw count pLN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","Total S+ Sw count (all LN)",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","number","Total S+ count (all LN)",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D28 Int-05","5","IC",NA,28,"2026-04-21",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","Neut IC50",35.27
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","ELISA Spike",22632.4752714851
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",134577
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",NA
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",134577
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","ASC count ILN",53
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","ASC count pLN",NA
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",53
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","GC count ILN",145
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","GC count pLN",NA
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",145
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",0
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",NA
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",0
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",2
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",NA
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",2
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",2
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",NA
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",NA
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",NA
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D60 TM-01","1","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",NA
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","Neut IC50",302.8
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","ELISA Spike",30107.1414304426
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",368511
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",NA
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",368511
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","ASC count ILN",49
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","ASC count pLN",NA
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",49
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","GC count ILN",3002
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","GC count pLN",NA
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",3002
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",71
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",NA
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",71
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",30
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",NA
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",30
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",101
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",31
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",NA
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",54.9
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",NA
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",6.67
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",NA
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",10
+"D60 TM-02","2","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",NA
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","Neut IC50",145
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","ELISA Spike",46005.6865385558
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",95883
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",NA
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",95883
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","ASC count ILN",11
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","ASC count pLN",NA
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",11
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","GC count ILN",286
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","GC count pLN",NA
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",286
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",8
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",NA
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",8
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",1
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",NA
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",1
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",9
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",37.5
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",NA
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",50
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",NA
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",NA
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D60 TM-03","3","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",NA
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","Neut IC50",1047
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","ELISA Spike",108899.407803831
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",213020
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",NA
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",213020
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","ASC count ILN",25
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","ASC count pLN",NA
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",25
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","GC count ILN",440
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","GC count pLN",NA
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",440
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",3
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",NA
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",3
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",8
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",NA
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",8
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",11
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",33.3
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",NA
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",33.3
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",NA
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",NA
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D60 TM-04","4","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",NA
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","Neut IC50",725.8
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","ELISA Spike",152092.559409508
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",219376
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",147
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",219523
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","ASC count ILN",27
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","ASC count pLN",0
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",27
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","GC count ILN",2060
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","GC count pLN",0
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",2060
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",3
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",3
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",2
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",2
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",5
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",33.3
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D60 TM-05","5","TM",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","Neut IC50",559.1
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","ELISA Spike",251303.978621032
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",139198
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",18057
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",157255
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","ASC count ILN",13
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","ASC count pLN",3
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",16
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","GC count ILN",453
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","GC count pLN",143
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",596
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",125
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",5
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",130
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",12
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",1
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",13
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",143
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",60
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",40
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",24.8
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",40
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",8.33
+"D60 TMd21-01","1","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","Neut IC50",411
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","ELISA Spike",122005.053866739
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",232515
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",1890
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",234405
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","ASC count ILN",55
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","ASC count pLN",1
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",56
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","GC count ILN",1644
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","GC count pLN",17
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",1661
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",68
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",2
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",70
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",14
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",14
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",84
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",76.5
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",5.88
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",21.4
+"D60 TMd21-02","2","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","Neut IC50",723.1
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","ELISA Spike",159905.267090624
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",76475
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",108
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",76583
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","ASC count ILN",8
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","ASC count pLN",0
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",8
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","GC count ILN",440
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","GC count pLN",0
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",440
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",31
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",31
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",1
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",1
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",32
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",41.9
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",35.5
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D60 TMd21-03","3","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","Neut IC50",826.9
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","ELISA Spike",60298.2686469406
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",425000
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",4336
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",429336
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","ASC count ILN",64
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","ASC count pLN",1
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",65
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","GC count ILN",8525
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","GC count pLN",14
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",8539
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",151
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",1
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",152
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",19
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",19
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",171
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",77.5
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",100
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",6.62
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",15.8
+"D60 TMd21-04","4","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","Neut IC50",174.2
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","ELISA Spike",56919.1672953838
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",537000
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",2114
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",539114
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","ASC count ILN",238
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","ASC count pLN",0
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",238
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","GC count ILN",9630
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","GC count pLN",18
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",9648
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",139
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",139
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",32
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",32
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",171
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",62.6
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",22.3
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",12.5
+"D60 TMd21-05","5","TMd21",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","Neut IC50",323.2
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","ELISA Spike",65502.3638851209
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",323586
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",538
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",324124
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","ASC count ILN",95
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","ASC count pLN",1
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",96
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","GC count ILN",508
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","GC count pLN",3
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",511
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",31
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",31
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",13
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",13
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",44
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",58.1
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",35.5
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",7.69
+"D60 Sol-01","1","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","Neut IC50",158.6
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","ELISA Spike",35801.9453131415
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",282452
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",163
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",282615
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","ASC count ILN",35
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","ASC count pLN",0
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",35
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","GC count ILN",651
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","GC count pLN",0
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",651
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",35
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",35
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",15
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",15
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",50
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",60
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",17.1
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",6.67
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",6.67
+"D60 Sol-02","2","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","Neut IC50",20
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","ELISA Spike",5945.80815991482
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",548000
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",8769
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",556769
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","ASC count ILN",70
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","ASC count pLN",5
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",75
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","GC count ILN",2298
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","GC count pLN",21
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",2319
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",1
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",1
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",14
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",14
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",15
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",100
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",14.3
+"D60 Sol-03","3","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","Neut IC50",20
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","ELISA Spike",11764.2920394905
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",196620
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",2515
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",199135
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","ASC count ILN",72
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","ASC count pLN",2
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",74
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","GC count ILN",365
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","GC count pLN",1
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",366
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",3
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",3
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",1
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",1
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",4
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",66.7
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",33.3
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D60 Sol-04","4","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","Neut IC50",424.7
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","ELISA Spike",33122.3134872225
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",136478
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",NA
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",136478
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","ASC count ILN",42
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","ASC count pLN",NA
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",42
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","GC count ILN",661
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","GC count pLN",NA
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",661
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",21
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",21
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",3
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",NA
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",3
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",24
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",52.4
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",NA
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",19
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",NA
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",NA
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D60 Sol-05","5","SOL",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",NA
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","Neut IC50",20
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","ELISA Spike",100
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",226708
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",6411
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",233119
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","ASC count ILN",67
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","ASC count pLN",3
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",70
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","GC count ILN",395
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","GC count pLN",0
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",395
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",1
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",1
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",1
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",1
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",2
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",100
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D60 Int-01","1","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","Neut IC50",20
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","ELISA Spike",100
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",379665
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",159
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",379824
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","ASC count ILN",49
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","ASC count pLN",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",49
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","GC count ILN",407
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","GC count pLN",1
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",408
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",3
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",3
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",3
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",33.3
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",33.3
+"D60 Int-02","2","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","Neut IC50",20
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","ELISA Spike",100
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",280159
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",NA
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",280159
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","ASC count ILN",80
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","ASC count pLN",NA
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",80
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","GC count ILN",1006
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","GC count pLN",NA
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",1006
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",1
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",NA
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",1
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",0
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",NA
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",0
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",1
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",100
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",NA
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",NA
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",NA
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",0
+"D60 Int-03","3","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",NA
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","Neut IC50",20
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","ELISA Spike",100
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",278418
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",13562
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",291980
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","ASC count ILN",27
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","ASC count pLN",4
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",31
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","GC count ILN",1549
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","GC count pLN",10
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",1559
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",0
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",0
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",2
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",2
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",2
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",0
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",50
+"D60 Int-04","4","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","Neut IC50",20
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","ELISA Spike",100
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","Total B Cell ILN",539000
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","Total B Cell pLN",4862
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","Total B cell count (all LN)",543862
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","ASC count ILN",78
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","ASC count pLN",4
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","Total ASC count (all LN)",82
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","GC count ILN",1140
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","GC count pLN",4
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","Total GC B cell count (all LN)",1144
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","S+ GC count ILN",1
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","S+ GC count pLN",0
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","Total S+ GC count (all LN)",1
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","S+ Sw count ILN",5
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","S+ Sw count pLN",0
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","Total S+ Sw count (all LN)",5
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","number","Total S+ count (all LN)",6
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) iLN",100
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","percentage","S+ LZ B cells (%) pLN",0
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) iLN",0
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","percentage","S+ DZ B cells (%) pLN",0
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) iLN",0
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38-CD11c+GL7-  B cells (%) pLN",0
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) iLN",20
+"D60 Int-05","5","IC",NA,60,"2026-05-26",1,"B","percentage","S+ CD38+CD11c+GL7-  B cells (%) pLN",0
